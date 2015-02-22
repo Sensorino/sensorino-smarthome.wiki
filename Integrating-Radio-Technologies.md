@@ -2,15 +2,15 @@
 
 The Sensorino server allows any number of Base scripts being connected to it at the same time, working as gateways to the actual radio modules and, through them, to remote devices.  Only two scripts are currently included in the source tree:
 * `base-connect.py` to connect to a Sensorino Base and through it to remote Sensorino nodes..
-* `base-dbus-ble.py` to connect to a Bluetooth Low-Energy adapter and remote Bluetooth devices.
+* `base-ble-dbus.py` to connect to a Bluetooth Low-Energy adapter and remote Bluetooth devices.
 
-One more script `base-test.py` can be used to simulate a Base and a remote node for development.  `base-test.py` and `base-dbus-ble.py` are based on the `base_lib` module.
+One more script `base-test.py` can be used to simulate a Base and a remote node for development.  `base-test.py` and `base-ble-dbus.py` are based on the `base_lib` module.
 
 A Base script needs to communicate with both the radio adapter in question and the Sensorino Smarthome server.  The Base API helps with the latter task.
 
 # base_lib Example
 
-This creates a very simple network with one remote node, one service and two data channels: one sensor and one actuator.  See [`base-test.py`](https://github.com/Sensorino/sensorino-smarthome/blob/master/base-test.py) and [`base-dbus-ble.py`](https://github.com/Sensorino/sensorino-smarthome/blob/master/base-dbus-ble.py) for more elaborate examples.
+This creates a very simple network with one remote node, one service and two data channels: one sensor and one actuator.  See [`base-test.py`](https://github.com/Sensorino/sensorino-smarthome/blob/master/base-test.py) and [`base-ble-dbus.py`](https://github.com/Sensorino/sensorino-smarthome/blob/master/base-ble-dbus.py) for more elaborate examples.
 
 ```python
 import base_lib
