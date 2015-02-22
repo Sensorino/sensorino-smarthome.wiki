@@ -24,13 +24,11 @@ See also the [project's README](https://github.com/Sensorino/sensorino-smarthome
 
 See [the Sensorino project's main wiki](https://github.com/Sensorino/Sensorino/wiki) for other information.  This wiki is for the server-specific documentation.
 
-Documentation work-in-progress.
-
 [[HTTP API]] used by the server's HTML5 GUI and for use by other applications.
 
-[[Base_lib API]] for interfacing with new Radio Access Technologies.
+[[Interfacing with new Radio Technologies|Integrating Radio Technologies]] through the base_lib API.
 
-[[Adding new Bluetooth devices]] to the Bluetooth Low-Energy (GATT profile) base script.
+[[Adding new Bluetooth devices]] to the Bluetooth Low-Energy base script.
 
 ## Contact
 
