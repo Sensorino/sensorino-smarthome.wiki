@@ -15,7 +15,7 @@ The following 6 endpoints exists at this time.
 |`/api/console.json`|Returns the last _N_ lines of Sensorino logs, each consisting of the timestamp and the [Sensorino Protocol](https://github.com/Sensorino/Sensorino/wiki/Sensorino-Protocol) JSON object.  _N_ is 30 right now.  _Time parameters_ optional.|Sends provided [Sensorino Protocol](https://github.com/Sensorino/Sensorino/wiki/Sensorino-Protocol) JSON object to a remote device.|
 |`/api/stream/console.json`|Streams a list object.  First _N_ elements contain the most recent log lines (same as `/api/console.json`).  Subsequent elements new log lines as they arrive.| _N/A_ |
 |`/api/floorplan.json`|Returns the current floorplan state.  _Time parameters_ optional.|Stores a new version of the floorplan in the database.|
-|`/api/<Address>/<Service ID>/<Data type>/<Channel number>/value.json`|Returns the current value of given data channel.  _Time parameters_ optional.|| _N/A_ |
+|`/api/<Address>/<Service ID>/<Data type>/<Channel number>/value.json`|Returns the current value of given data channel.  _Time parameters_ optional.| _N/A_ |
 
 ## Time parameters
 
