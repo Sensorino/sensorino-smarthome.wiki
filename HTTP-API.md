@@ -23,7 +23,7 @@ The following 6 endpoints exists at this time.
 
 The calls that accept _time parameters_ allow requesting historical data from the database.  The historical data is in the same format as current data (i.e. as if no parameters were passed to the call), only data that was current at the point in time given by the parameters is returned instead.
 
-For example a GET call to `/api/sensorino.json?at=1400000000` will return the state of all nodes, services and data channels on Tuesday May 13, 2014 at 16:53:20 UTC + 500 milliseconds.
+For example a GET call to `/api/sensorino.json?at=1400000000.5` will return the state of all nodes, services and data channels on Tuesday May 13, 2014 at 16:53:20 UTC + 500 milliseconds.
 
 ```shell
 $ curl http://localhost:8000/api/sensorino.json?at=1400000000.5
