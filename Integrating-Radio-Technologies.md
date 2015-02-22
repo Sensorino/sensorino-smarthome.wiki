@@ -70,9 +70,9 @@ Three main classes are defined.  See [Sensorino Architecture](https://github.com
     |`get_chan_num(service)`|Accepts a `base_lib.base_service` parameter and returns the channel number of this channel within the service.  Together the channel data type and channel number form the channel ID, unique within the service.  If channel is not part of the service, an exception will be raised.|
     |`is_actuator()`|True if `__init__`'s `writable` argument was True.|
     |`set_name()`||
+    |`get_value()`|Returns channel's current value -- this may be the last value published (for sensors) or set (for actuators) or, if overloaded, it may trigger reading the value at the time of the call from a remote device.|
     |`set_value(new_value)`|Sets a new value for this channel.  User code is not expect to use this method, but may overload it to implement actuator channels.  Server will call this when it requests a new actuator value to be set and `.publish_value` (see below) will call this for sensor channels.
     |`publish_value(new_value)`|Updates the channel's value and sends the new value to the server.  Should normally only be called for sensor channels.|
-    |`get_value()`|Returns channel's current value -- this may be the last value published (for sensors) or set (for actuators) or, if overloaded, it may trigger reading the value at the time of the call from a remote device.|
 
 The following functions are also defined:
 
@@ -80,6 +80,11 @@ The following functions are also defined:
 |---|---|
 |`base_lib.base_create_node(...)`|Creates a new `base_lib.base_node` object (same as if the constructor was called) and adds it to the base_lib's state making it visible to the server.|
 |`base_lib.base_add_node(node)`|Adds an existing `base_node` object to base_lib's state.|
+
+Main loop functions:
+
+|Function||
+|---|---|
 |`base_lib.base_init(base_name)`|Connects this base script to the server and introduces ourselves as `base_name`.  The name should be a unique local radio adapter's name or identifier so that the server knows which radio adapter to use for traffic addressed to a node which has been detect through this base script instance.|
 |`base_lib.base_run(timeout)`|Run the server communication main loop for `timeout` seconds.  It is possible to integrate this main loop with other python main loops based on `select` calls.|
 |`base_lib.base_done()`|Call this to close the server connection and free up any resources.|
